@@ -1,66 +1,291 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Maak (معاك) – Caregiving Services Platform
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**Maak** is a web-based caregiving platform designed to connect individuals and families with qualified caregivers who provide assistance and support for elderly people and individuals who need daily care.
 
-## About Laravel
+The platform simplifies the process of finding caregivers, exploring their profiles, booking caregiving services, and communicating with caregivers through one centralized system.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+The project focuses on making caregiving services more accessible, organized, and convenient while providing a reliable experience for both customers and caregivers.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+---
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Key Features
 
-## Learning Laravel
+### 1. User Management & Authentication
+- User registration and login.
+- Role-based access control.
+- Three user roles: Customer, Caregiver, and Administrator.
+- Separate experiences and permissions based on user roles.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### 2. Customer Features
+- Create and manage customer profiles.
+- Add personal and medical information.
+- Browse available caregiver profiles.
+- View caregiver details, experience, skills, and hourly rates.
+- Book caregiving services.
+- Choose between different booking plans.
+- Track booking status and payment status.
+- Communicate through the messaging system.
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+### 3. Caregiver Features
+- Create and manage caregiver profiles.
+- Provide professional experience and skills.
+- Add hourly rates and relevant medical backgrounds.
+- Manage caregiver availability and account status.
+- Receive and manage customer bookings.
+- Maintain professional profiles for customers to review.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 4. Booking Management
+- Book caregiving services through different plans:
+  - Individual sessions.
+  - Weekly subscriptions.
+  - Monthly subscriptions.
+- Manage booking requests and their statuses.
+- Track payment statuses.
+- Associate customers with their selected caregivers.
 
-## Laravel Sponsors
+### 5. Admin Dashboard
+- Centralized administration panel.
+- Manage customers and caregivers.
+- Review and manage caregiver accounts.
+- Manage bookings and booking statuses.
+- Monitor platform activities.
+- Manage the platform through a dedicated administrative interface.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### 6. Communication & Reviews
+- Messaging functionality for communication.
+- Customer feedback and caregiver ratings.
+- Caregiver profiles displaying relevant information.
 
-### Premium Partners
+### 7. Multilingual Interface
+- Arabic and English language support.
+- Right-to-left (RTL) layout for Arabic.
+- Left-to-right (LTR) layout for English.
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+---
 
-## Contributing
+## Technologies Used
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+| Technology | Purpose |
+|---|---|
+| PHP 8.1+ | Backend development |
+| Laravel 10 | Backend framework |
+| MySQL | Database management |
+| Laravel Jetstream | Authentication and user management |
+| Livewire 3 | Dynamic user interfaces |
+| Blade | Frontend templating |
+| JavaScript | Client-side functionality |
+| Tailwind CSS | UI styling |
+| Vite | Frontend asset bundling |
+| HTML5 & CSS3 | Web structure and styling |
 
-## Code of Conduct
+---
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## System Architecture
 
-## Security Vulnerabilities
+Maak follows a role-based architecture with three main user types:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+- **Customer:** Searches for caregivers and books services.
+- **Caregiver:** Provides caregiving services and manages their professional profile and bookings.
+- **Administrator:** Oversees users, caregivers, and platform operations.
+
+The application uses Laravel's MVC architecture to organize business logic, database interactions, and presentation.
+
+---
+
+## Database Overview
+
+The application uses MySQL to manage its main entities and their relationships.
+
+Core database entities include:
+
+- **Users:** Authentication, personal information, and user roles.
+- **Caregivers:** Professional details, experience, skills, rates, and availability.
+- **Customers:** Customer profiles and medical information.
+- **Bookings:** Customer-caregiver relationships, booking plans, and statuses.
+- **Messages:** Communication between users.
+
+---
+
+## Installation & Setup
+
+Follow these steps to run Maak locally.
+
+### Prerequisites
+
+Make sure you have the following installed:
+
+- PHP 8.1 or higher
+- Composer
+- Node.js and npm
+- MySQL
+- XAMPP or another local PHP development environment
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/alaaakram22/maak.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd maak
+```
+
+### 2. Install PHP Dependencies
+
+```bash
+composer install
+```
+
+### 3. Install Frontend Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create your environment file:
+
+```bash
+cp .env.example .env
+```
+
+Generate the application key:
+
+```bash
+php artisan key:generate
+```
+
+### 5. Configure the Database
+
+Create a MySQL database named:
+
+```sql
+CREATE DATABASE maak;
+```
+
+Update your `.env` file with your database credentials:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=maak
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+### 6. Run Database Migrations
+
+```bash
+php artisan migrate
+```
+
+If database seeders are configured and you want to populate sample data, run:
+
+```bash
+php artisan db:seed
+```
+
+### 7. Create the Storage Link
+
+```bash
+php artisan storage:link
+```
+
+### 8. Compile Frontend Assets
+
+For development:
+
+```bash
+npm run dev
+```
+
+Or build production assets:
+
+```bash
+npm run build
+```
+
+### 9. Start the Laravel Development Server
+
+```bash
+php artisan serve
+```
+
+Open the application in your browser:
+
+```text
+http://127.0.0.1:8000
+```
+
+---
+
+## Project Structure
+
+```text
+maak/
+│
+├── app/
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   └── Middleware/
+│   ├── Models/
+│   └── Providers/
+│
+├── bootstrap/
+├── config/
+├── database/
+│   ├── migrations/
+│   ├── seeders/
+│   └── factories/
+│
+├── public/
+│   └── assets/
+│
+├── resources/
+│   ├── views/
+│   ├── css/
+│   └── js/
+│
+├── routes/
+│   ├── web.php
+│   └── api.php
+│
+├── storage/
+├── tests/
+│
+├── .env.example
+├── artisan
+├── composer.json
+├── package.json
+└── README.md
+```
+
+---
+
+## Future Improvements
+
+Potential improvements for future versions include:
+
+- Online payment gateway integration.
+- Real-time notifications for booking updates.
+- Advanced caregiver search and filtering.
+- Enhanced booking and scheduling management.
+- Additional reporting and analytics features.
+
+---
+
+## Author
+
+**Alaa Akram**
+
+GitHub: [@alaaakram22](https://github.com/alaaakram22)
+
+---
 
 ## License
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+This project was developed as an academic graduation project.
